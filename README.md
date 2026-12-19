@@ -11,7 +11,7 @@
                         ██        ██  ██   ██                                                      
                         ███████  ██    ██  ███████
 
-AbsoluteZero.exe | a Long Chaotic Destructive GDI Malware Made in C# You need .net 3.5 to run this
+AbsoluteZero.exe | a Long Chaotic Destructive GDI Malware Made in C# You need .net 3.5 to run this.
 Update: Fixed the exception errors caused by this binary allowing it to function properly took long enough
 ----------------------------------------------------------------------------------------------------------
 Disclaimer this is Malware and should only be ran in a Virtual Machine or dedicated hardware that has nothing important in it under any circumstance IDKDUDE is not responsible for any damages caused by this executable it is your job to prevent running this in the first place running this on hardware that you do not own will result in data loss and potential legal consequences as this executable has a lot of destructive potential both high level and low level. this was simply created for educational and entertainment purposes on what GDI Malwares are truly capable of doing.
